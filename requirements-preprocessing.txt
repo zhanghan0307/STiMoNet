@@ -1,0 +1,6 @@
+-r requirements.txt
+# Raw RWR/ssGSEA and histology preprocessing; install compatible R first.
+rpy2
+tensorflow
+opencv-python
+Pillow>=9.1

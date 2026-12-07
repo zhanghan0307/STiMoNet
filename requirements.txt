@@ -1,0 +1,7 @@
+# Core training and preprocessing utilities. Not a version lock.
+numpy
+pandas
+scipy
+scikit-learn
+torch
+tqdm

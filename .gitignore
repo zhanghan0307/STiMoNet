@@ -1,0 +1,26 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.idea/
+.vscode/
+.DS_Store
+# Large data and generated results are external to the repository.
+data/*
+!data/README.md
+dataset/
+results/
+outputs/
+checkpoints/
+*.pt
+*.pth
+*.h5ad
+*.h5
+*.npy
+*.npz
+configs/local*.json

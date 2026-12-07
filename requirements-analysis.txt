@@ -1,0 +1,6 @@
+-r requirements.txt
+umap-learn
+matplotlib
+seaborn
+statsmodels
+openpyxl

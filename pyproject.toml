@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "stimonet"
+version = "0.1.0"
+description = "Knowledge-enhanced multimodal graph learning for spatial cell-cell communication inference"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "pandas", "scipy", "scikit-learn", "torch", "tqdm"]
+
+[project.optional-dependencies]
+preprocessing = ["rpy2", "tensorflow", "opencv-python", "Pillow>=9.1"]
+analysis = ["umap-learn", "matplotlib", "seaborn", "statsmodels", "openpyxl"]
+
+[tool.setuptools.packages.find]
+include = ["stimonet*"]

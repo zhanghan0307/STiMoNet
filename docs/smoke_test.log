@@ -1,0 +1,8 @@
+Epoch 1: loss=7.57229 val_auc=1.0000
+Epoch 2: loss=8.13435 val_auc=0.7500
+True
+True
+True
+False
+Results: /tmp/tmpts_7q7yb/results
+PASS: graph sensitivity, holdout masking, synthetic CPU training, indexed symmetric output
