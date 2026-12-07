@@ -5,7 +5,9 @@
 STiMoNet integrates spatial transcriptomic expression, ligand–receptor interactions, transcriptional regulation, pathway activity, tissue morphology and spatial organization to infer potential spot-level interactions. Its architecture combines knowledge-enhanced features, complementary graph views, shared–specific variational encoders, hierarchical residual multi-head attention and joint feature/graph reconstruction.
 
 > Release status: research code, reorganized from the supplied implementation. The default `audited` training mode contains scientific corrections described in [the audit](docs/CODE_AUDIT.md). It must not be represented as the exact version that generated the manuscript figures until those experiments have been rerun. `legacy` is an approximate historical compatibility mode, not a valid held-out benchmark. Original source files are supplied separately to the maintainer.
-![Uploading 流程图_20260914.png…]()
+<p align="center">
+  <img src="overview.svg" width="85%" alt="STiMoNet Overview">
+</p>
 
 ## Installation
 
